@@ -16,7 +16,7 @@ plugins {
 
 val modversion = providers.gradleProperty("mod.version").get();
 
-group = "com.github.uucomma.neohammers"
+group = "com.github.uucomma.polyhammers"
 version = "$modversion+mc${libs.versions.minecraft.get()}"
 
 val buildNumber = providers.gradleProperty("mod.buildNum").get()
@@ -153,7 +153,7 @@ publishMods {
 	val jarArchive = tasks.jar.flatMap { it.archiveFile }
 
 	type.set(ReleaseType.of(providers.gradleProperty("publish.releaseType").get()))
-	displayName.set("Neo Hammers v${project.version}")
+	displayName.set("Poly Hammers v${project.version}")
 
 	dryRun.set(providers.gradleProperty("publish.dryRun").get() == "true")
 
