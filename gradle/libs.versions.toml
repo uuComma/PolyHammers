@@ -1,0 +1,34 @@
+[versions]
+fabric-loom = "1.20-SNAPSHOT"
+modstitch-manifests = "0.1.3"
+modstitch-modrepos = "0.1.2"
+modpublishplugin = "2.2.1"
+
+minecraft = "26.4.1"
+fabric-loader = "0.20.1"
+
+fabric-api = "0.170.0+26.4.1"
+fcapi = "26.4.3"
+modmenu = "22.0.0-rc.3"
+neohammers = "8WxcWhh1"
+polymer-core = "0.19.1+26.4.1"
+polymer-resourcepack = "0.19.1+26.4.1"
+polymer-autohost = "0.19.1+26.4.1"
+
+[libraries]
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
+
+fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric-api" }
+fcapi-fabricimpl = { module = "fuzs.forgeconfigapiport:forgeconfigapiport-fabric", version.ref = "fcapi" }
+neohammers = { module = "maven.modrinth:neo-hammers", version.ref = "neohammers" }
+modmenu = { module = "com.terraformersmc:modmenu", version.ref = "modmenu" }
+polymer-core = { module = "eu.pb4:polymer-core", version.ref = "polymer-core" }
+polymer-resourcepack = { module = "eu.pb4:polymer-resource-pack", version.ref = "polymer-resourcepack" }
+polymer-autohost = { module = "eu.pb4:polymer-autohost", version.ref = "polymer-autohost" }
+
+[plugins]
+fabric-loom = { id = "net.fabricmc.fabric-loom", version.ref = "fabric-loom" }
+modstitch-manifests = { id = "dev.isxander.mtk.manifests", version.ref = "modstitch-manifests" }
+modstitch-modrepos = { id = "dev.isxander.mtk.modrepos", version.ref = "modstitch-modrepos" }
+modpublishplugin = { id = "me.modmuss50.mod-publish-plugin", version.ref = "modpublishplugin" }
